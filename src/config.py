@@ -1,0 +1,4 @@
+
+BATCH_SIZE = 4096
+NUM_EPOCHS = 40
+
