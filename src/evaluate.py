@@ -9,7 +9,7 @@ model.load_state_dict(torch.load("../checkpoints/model.pth", map_location=device
 model.eval()
 
 @torch.no_grad()
-def predict(model, X, threshold=0.719, batch=8192):
+def predict(model, X, threshold=0.73, batch=8192):
     preds = []
     for k in range(0, X.shape[0], batch):
         probs = torch.softmax(model(X[k:k+batch]), dim=1)[:, 1]
